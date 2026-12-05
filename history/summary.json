@@ -4,13 +4,13 @@
     "url": "https://imaginaryctf.org",
     "icon": "https://imaginaryctf.org/img/logo.png",
     "slug": "imaginary-ctf",
-    "status": "up",
+    "status": "down",
     "uptime": "94.85%",
-    "uptimeDay": "70.97%",
-    "uptimeWeek": "32.13%",
-    "uptimeMonth": "21.08%",
+    "uptimeDay": "70.94%",
+    "uptimeWeek": "33.53%",
+    "uptimeMonth": "21.40%",
     "uptimeYear": "75.65%",
-    "time": 861,
+    "time": 862,
     "timeDay": 232,
     "timeWeek": 363,
     "timeMonth": 282,
@@ -123,7 +123,8 @@
       "2026-11-22": 1440,
       "2026-11-21": 1440,
       "2026-11-20": 973,
-      "2026-12-04": 418
+      "2026-12-04": 418,
+      "2026-12-05": 0
     }
   },
   {
@@ -143,7 +144,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-05": 414,
+      "2026-12-05": 555,
       "2026-12-04": 1440,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
