@@ -5,16 +5,16 @@
     "icon": "https://imaginaryctf.org/img/logo.png",
     "slug": "imaginary-ctf",
     "status": "down",
-    "uptime": "94.81%",
-    "uptimeDay": "99.97%",
+    "uptime": "94.77%",
+    "uptimeDay": "18.01%",
     "uptimeWeek": "52.32%",
     "uptimeMonth": "23.66%",
-    "uptimeYear": "75.40%",
-    "time": 863,
-    "timeDay": 272,
+    "uptimeYear": "75.18%",
+    "time": 864,
+    "timeDay": 0,
     "timeWeek": 318,
     "timeMonth": 250,
-    "timeYear": 1098,
+    "timeYear": 1100,
     "dailyMinutesDown": {
       "2025-12-24": 157,
       "2026-05-05": 112,
@@ -126,7 +126,8 @@
       "2026-12-04": 418,
       "2026-12-06": 431,
       "2026-12-05": 885,
-      "2026-12-07": 0
+      "2026-12-08": 626,
+      "2026-12-07": 555
     }
   },
   {
@@ -135,7 +136,7 @@
     "icon": "https://fdow.nl/img/cover.svg",
     "slug": "f-downl",
     "status": "down",
-    "uptime": "49.43%",
+    "uptime": "49.40%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -146,7 +147,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 886,
+      "2026-12-08": 626,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -509,8 +511,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   }
 ]
