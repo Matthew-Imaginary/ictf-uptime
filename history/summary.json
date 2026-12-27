@@ -6,14 +6,14 @@
     "slug": "imaginary-ctf",
     "status": "up",
     "uptime": "94.05%",
-    "uptimeDay": "49.85%",
-    "uptimeWeek": "40.35%",
-    "uptimeMonth": "26.32%",
+    "uptimeDay": "71.20%",
+    "uptimeWeek": "49.03%",
+    "uptimeMonth": "28.33%",
     "uptimeYear": "71.31%",
     "time": 928,
-    "timeDay": 183,
-    "timeWeek": 3245,
-    "timeMonth": 1566,
+    "timeDay": 157,
+    "timeWeek": 3227,
+    "timeMonth": 1485,
     "timeYear": 1183,
     "dailyMinutesDown": {
       "2026-05-05": 112,
@@ -153,7 +153,7 @@
     "icon": "https://fdow.nl/img/cover.svg",
     "slug": "f-downl",
     "status": "down",
-    "uptime": "48.92%",
+    "uptime": "48.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -164,7 +164,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-26": 860,
+      "2026-12-27": 300,
+      "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -527,8 +528,7 @@
       "2025-12-31": 1440,
       "2025-12-30": 1440,
       "2025-12-29": 1440,
-      "2025-12-28": 1440,
-      "2025-12-27": 1440
+      "2025-12-28": 1440
     }
   }
 ]
